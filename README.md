@@ -45,6 +45,7 @@ Self-hosted, source-available, no vendor lock-in. First for myself, then shared 
 | 10 | **[SelfMediaHub](https://github.com/s3lfcod3r/selfmediahub)** | Your media library at a glance — a read-only analysis, monitoring & quality-control layer over Emby/Jellyfin/Plex and local folders. Never a media server, never writes back: completeness, technical quality, tags & rules, FSK ratings. | FastAPI · Python · SQLite · Docker | 🟢 Live |
 | 11 | **[SelfStorm](https://github.com/s3lfcod3r/selfstorm)** | Storms, honestly forecast — a severe-weather & hail traffic light that weighs several weather models against each other. [wetter.selfcoder.de](https://wetter.selfcoder.de) | HTML · JavaScript · Browser | 🟢 Live |
 | 12 | **[SelfBike](https://github.com/s3lfcod3r/SelfBike)** | Your e-bike, read out — reads your own Bosch Smart System e-bike over USB right in the browser and safely changes a few settings, with backup and read-back. No install, no account. [bike.selfcoder.de](https://bike.selfcoder.de) | HTML · JavaScript · WebUSB | 🟢 Live |
+| 13 | **[SelfFile](https://github.com/s3lfcod3r/selffile)** | Share files, not your cloud — a tiny, hardened file server: one login per friend, share links with password, expiry and auto-delete, private SelfStore source. Admin stays at home, 2FA included. | FastAPI · Python · SQLite · Docker | 🟡 Beta |
 
 ### 📦 Unraid packages
 
@@ -87,6 +88,7 @@ Self-hosted, Quellcode einsehbar, ohne Vendor Lock-in. Erst für mich selbst, da
 | 10 | **[SelfMediaHub](https://github.com/s3lfcod3r/selfmediahub)** | Deine Mediathek auf einen Blick — eine read-only Analyse-, Monitoring- und Qualitätsschicht über Emby/Jellyfin/Plex und lokale Ordner. Kein Medienserver, schreibt nie zurück: Vollständigkeit, technische Qualität, Tags & Regeln, FSK-Freigaben. | FastAPI · Python · SQLite · Docker | 🟢 Live |
 | 11 | **[SelfStorm](https://github.com/s3lfcod3r/selfstorm)** | Unwetter, ehrlich vorhergesagt — eine Unwetter- & Hagel-Ampel, die mehrere Wettermodelle ehrlich gegeneinander rechnet. [wetter.selfcoder.de](https://wetter.selfcoder.de) | HTML · JavaScript · Browser | 🟢 Live |
 | 12 | **[SelfBike](https://github.com/s3lfcod3r/SelfBike)** | Dein E-Bike, ausgelesen — liest dein eigenes Bosch-Smart-System-E-Bike per USB direkt im Browser aus und ändert wenige Einstellungen sicher, mit Backup und Rücklesen. Ohne Installation, ohne Konto. [bike.selfcoder.de](https://bike.selfcoder.de) | HTML · JavaScript · WebUSB | 🟢 Live |
+| 13 | **[SelfFile](https://github.com/s3lfcod3r/selffile)** | Dateien teilen, nicht die Cloud — ein kleiner, gehärteter Datei-Server: ein Login pro Freund, Teilen-Links mit Passwort, Ablauf und Auto-Löschen, private SelfStore-Quelle. Verwaltung bleibt zuhause, 2FA inklusive. | FastAPI · Python · SQLite · Docker | 🟡 Beta |
 
 ### 📦 Unraid-Pakete
 
